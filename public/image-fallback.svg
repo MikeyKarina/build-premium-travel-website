@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Travel photograph unavailable">
+  <defs><linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#234e45"/><stop offset="1" stop-color="#123B35"/></linearGradient></defs>
+  <rect width="1200" height="750" fill="url(#sky)"/>
+  <circle cx="920" cy="180" r="100" fill="#C99A4A" opacity=".72"/>
+  <path d="M0 540 260 325 470 480 750 280 1200 570v180H0Z" fill="#32695e"/>
+  <path d="M0 610 230 480 445 635 770 430 1200 655v95H0Z" fill="#0b2420" opacity=".68"/>
+  <path d="M0 680c230-70 430 60 680-20s340-65 520-35v125H0Z" fill="#0b2420"/>
+  <circle cx="600" cy="375" r="53" fill="#123B35" stroke="#C99A4A" stroke-width="2"/>
+  <path d="M580 397v-42l40 42v-42" fill="none" stroke="#F7F5EF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="475" fill="#F7F5EF" text-anchor="middle" font-family="Georgia,serif" font-size="24" letter-spacing="2">TRIP TO N' TOURS</text>
+</svg>
